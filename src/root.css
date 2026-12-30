@@ -1,0 +1,227 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background: #f1f5f9;
+  color: #1e293b;
+}
+
+.userApp { 
+  min-height: 100vh;
+  width: 100%;
+  padding: 40px 4%;
+  background: linear-gradient(135deg, #f8fafc, #eef2ff);
+}
+
+.userApp > h1 {
+  text-align: center;
+  font-size: 34px;
+  font-weight: 800;
+  color: #172554;
+  margin-bottom: 35px;
+  position: relative;
+}
+
+.userApp > h1::after {
+  content: "";
+  display: block;
+  width: 65px;
+  height: 4px;
+  background: #4f46e5;
+  border-radius: 10px;
+  margin: 10px auto 0;
+}
+
+.userContain {
+  max-width: 1500px;
+  margin: auto;
+  align-items: start;
+  position: relative;
+}
+
+.userContain > div:first-child {
+  background: white;
+  padding: 22px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  overflow-x: auto;
+}
+
+table {
+  width: 100%;
+  min-width: 700px;
+  border-collapse: collapse;
+  text-align: center;
+}
+
+thead {
+  background: linear-gradient(135deg, #4338ca, #6366f1);
+  color: white;
+}
+
+th {
+  padding: 16px 13px;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  white-space: nowrap;
+  font-size: 14px;
+}
+
+tr td{
+  font-size: 14px;
+}
+
+th:first-child {
+  border-radius: 8px 0 0 0;
+}
+
+th:last-child {
+  border-radius: 0 8px 0 0;
+}
+
+td {
+  padding: 15px 13px;
+  font-size: 12px;
+  color: #475569;
+  border-bottom: 1px solid #edf0f5;
+  white-space: nowrap;
+}
+
+tbody tr {
+  transition: background 0.2s ease;
+}
+
+tbody tr:nth-child(even) {
+  background: #f8fafc;
+}
+
+tbody tr:hover {
+  background: #eef2ff;
+}
+
+td button {
+  border: none;
+  padding: 7px 13px;
+  border-radius: 6px;
+  color: white;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+td button:first-child {
+  background: #2563eb;
+}
+
+td button:first-child:hover {
+  background: #1d4ed8;
+  transform: translateY(-2px);
+}
+
+td button:last-child {
+  background: #ef4444;
+}
+
+td button:last-child:hover {
+  background: #dc2626;
+  transform: translateY(-2px);
+}
+
+.addUserBtn{
+  padding: 7px;
+  position: absolute;
+  top: -39px;
+  right: 10px;
+  border-radius: 5px;
+  font-weight: bold;
+  border: none;
+  background-color: rgba(0, 128, 0, 0.785);
+  color: white;
+  transition: 0.3s ease;
+}
+
+.addUserBtn:hover{
+  transform: translateY(-2px);
+}
+
+
+.userFields {
+  background: white;
+  padding: 28px;
+  border-radius: 16px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  border: 1px solid #edf0f5;
+  position: sticky;
+  top: 20px;
+}
+
+.userFields h3 {
+  font-size: 19px;
+  color: #172554;
+  margin-bottom: 25px;
+  font-weight: 700;
+}
+
+.userFields input,select {
+  width: 100%;
+  padding: 13px 15px;
+  border: 1px solid #dbe2ea;
+  border-radius: 8px;
+  font-family: inherit;
+  font-size: 13px;
+  color: #334155;
+  outline: none;
+  background: #f8fafc;
+  transition: all 0.3s ease;
+  margin-bottom: 8px;
+}
+
+.userFields input::placeholder {
+  color: #94a3b8;
+}
+
+.userFields input:focus {
+  border-color: #6366f1;
+  background: white;
+  box-shadow: 0 0 0 4px rgba(99, 102, 241, 0.1);
+}
+
+.userFields form br {
+  display: none;
+}
+
+.userFields form button {
+  width: 100%;
+  padding: 13px;
+  margin-top: 10px;
+  border: none;
+  border-radius: 8px;
+  background: linear-gradient(135deg, #4f46e5, #6366f1);
+  color: white;
+  font-family: inherit;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.userFields form button:hover {
+  background: linear-gradient(135deg, #3730a3, #4f46e5);
+  transform: translateY(-2px);
+  box-shadow: 0 7px 15px rgba(79, 70, 229, 0.2);
+}
+
+.DeletePopBtns{
+  display: flex;
+  justify-content: right;
+}
+
+.inputError,.inputError:focus{
+  border: 2px solid red !important;
+  outline: none;
+}
