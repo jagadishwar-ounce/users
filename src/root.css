@@ -105,10 +105,10 @@ tbody tr:hover {
 
 td button {
   border: none;
-  padding: 7px 13px;
+  padding: 8px 15px;
   border-radius: 6px;
   color: white;
-  font-size: 11px;
+  font-size: 13px;
   font-weight: 600;
   cursor: pointer;
   transition: 0.3s ease;
